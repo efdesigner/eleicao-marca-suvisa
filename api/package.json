@@ -1,0 +1,10 @@
+{
+  "name": "voting-api",
+  "version": "1.0.0",
+  "description": "API serverless para sistema de votação",
+  "main": "index.js",
+  "dependencies": {
+    "multiparty": "^4.2.3"
+  }
+}
+
